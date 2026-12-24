@@ -1,0 +1,12 @@
+# Python / 仮想環境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.DS_Store
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
